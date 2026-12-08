@@ -48,7 +48,9 @@ Em uma frase: teste automatizado, funcional, dinâmico, de caixa-preta, no níve
 Vídeo da reprodução: [evidencias/reproducao-standard-user.mp4](evidencias/reproducao-standard-user.mp4)
 
 ## Defeito encontrado
-https://github.com/jhannyfer/teste-automatizado-dupla/issues/1
+[#1 – [BUG] Checkout: compra não é concluída com problem_user (campo Last Name não aceita texto)](https://github.com/jhannyfer/teste-automatizado-dupla/issues/1)
+
+Encontrado pelo teste automatizado **TA-04** na regressão com o problem_user. Para reproduzir, importe `gravacoes/ta-04-problem-user.json` no Recorder do Chrome e clique em Replay.
 
 ## Como reproduzir estes testes
 1. Abra o Google Chrome em https://www.saucedemo.com/
