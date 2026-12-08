@@ -1,0 +1,167 @@
+{
+    "title": "TA - 03 Adicionar ao carrinho - problem_user",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1312,
+            "height": 872,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://www.saucedemo.com/",
+                    "title": "Swag Labs"
+                }
+            ],
+            "url": "https://www.saucedemo.com/"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Username"
+                ],
+                [
+                    "[data-test='username']"
+                ],
+                [
+                    "xpath///*[@data-test=\"username\"]"
+                ],
+                [
+                    "pierce/[data-test='username']"
+                ]
+            ],
+            "offsetX": 67,
+            "offsetY": 22.085708618164062
+        },
+        {
+            "type": "change",
+            "target": "main",
+            "selectors": [
+                "aria/Username",
+                "[data-test='username']",
+                "xpath///*[@data-test=\"username\"]",
+                "pierce/[data-test='username']"
+            ],
+            "value": "problem_user"
+        },
+        {
+            "type": "keyUp",
+            "target": "main",
+            "key": "-"
+        },
+        {
+            "type": "change",
+            "target": "main",
+            "selectors": [
+                "aria/Username",
+                "[data-test='username']",
+                "xpath///*[@data-test=\"username\"]",
+                "pierce/[data-test='username']"
+            ],
+            "value": "problem_user"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "[data-test='password']"
+                ],
+                [
+                    "xpath///*[@data-test=\"password\"]"
+                ],
+                [
+                    "pierce/[data-test='password']"
+                ]
+            ],
+            "offsetX": 72,
+            "offsetY": 16.885711669921875
+        },
+        {
+            "type": "change",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Password"
+                ],
+                [
+                    "[data-test='password']"
+                ],
+                [
+                    "xpath///*[@data-test=\"password\"]"
+                ],
+                [
+                    "pierce/[data-test='password']"
+                ]
+            ],
+            "value": "secret_sauce"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Login[role=\"button\"]"
+                ],
+                [
+                    "[data-test='login-button']"
+                ],
+                [
+                    "xpath///*[@data-test=\"login-button\"]"
+                ],
+                [
+                    "pierce/[data-test='login-button']"
+                ],
+                [
+                    "text/Login"
+                ]
+            ],
+            "offsetX": 122,
+            "offsetY": 19.685699462890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-test='add-to-cart-sauce-labs-backpack']"
+                ],
+                [
+                    "xpath///*[@data-test=\"add-to-cart-sauce-labs-backpack\"]"
+                ],
+                [
+                    "pierce/[data-test='add-to-cart-sauce-labs-backpack']"
+                ]
+            ],
+            "offsetX": 64.22857666015625,
+            "offsetY": 12.914276123046875
+        },
+        {
+            "type": "waitForElement",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Cart, 1 items",
+                    "aria/[role=\"generic\"]"
+                ],
+                "[data-test='shopping-cart-badge']",
+                "xpath///*[@data-test=\"shopping-cart-badge\"]",
+                "pierce/[data-test='shopping-cart-badge']"
+            ],
+            "properties": {
+                "innerText": "1"
+            }
+        }
+    ]
+}
